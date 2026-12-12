@@ -590,3 +590,13 @@ main > * { pointer-events: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .avatar-ring circle { stroke-dashoffset: 0; }
 }
+
+/* Password screen shown while SITE_HIDDEN is on. */
+.gate { min-height: 100dvh; display: grid; place-items: center; padding: 24px; background: var(--map-bg); }
+.gate-card { width: min(100%, 380px); padding: 32px 28px; border-radius: 18px; border: 1px solid var(--line); background: var(--surface); box-shadow: var(--shadow); }
+.gate-card h1 { margin: 0; font-family: var(--display); font-size: 36px; font-weight: 700; letter-spacing: 0.01em; line-height: 1; }
+.gate-card p { margin: 10px 0 22px; color: var(--muted); font-size: 15px; }
+.gate-form { display: flex; gap: 8px; }
+.gate-input { flex: 1; min-width: 0; height: 40px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface-2); color: var(--text); font: inherit; font-size: 15px; }
+.gate-input:focus { outline: none; border-color: var(--orange); box-shadow: 0 0 0 4px var(--orange-soft); }
+.gate-error { min-height: 20px; margin: 10px 0 0 !important; color: var(--orange) !important; font-size: 13px !important; }
