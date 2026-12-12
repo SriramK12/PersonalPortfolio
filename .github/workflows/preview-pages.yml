@@ -30,6 +30,8 @@ jobs:
           STRAVA_CLIENT_ID: ${{ secrets.STRAVA_CLIENT_ID }}
           STRAVA_CLIENT_SECRET: ${{ secrets.STRAVA_CLIENT_SECRET }}
           STRAVA_REFRESH_TOKEN: ${{ secrets.STRAVA_REFRESH_TOKEN }}
+          # Hash of the password screen's password (set with `npm run site:password`).
+          NEXT_PUBLIC_SITE_PASSWORD_HASH: ${{ secrets.SITE_PASSWORD_HASH }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: out

@@ -51,3 +51,7 @@ Metrics come from the owner's résumé; phone, email, and unverified social acco
     npm run build:preview
 
 Only `out/` is uploaded. `trailingSlash: true` generates route directories with index.html so direct links and refreshes work on Pages. The site is served at https://sriramkakumanu.com/ (custom domain set in the repo's Pages settings; DNS at GoDaddy points the apex at GitHub Pages' A records and `www` at `sriramk12.github.io`). Old `sriramk12.github.io/PersonalPortfolio/` links redirect there. `PREVIEW_BASE_PATH` is still supported for hosting under a subpath.
+
+## Hiding the site
+
+While `SITE_HIDDEN` in `content/site.ts` is `true`, every page sits behind a password screen and tells search engines not to index it. Set or change the password with `npm run site:password`: it asks for the password (typed hidden), saves only a salted SHA-256 hash as the `SITE_PASSWORD_HASH` GitHub secret and in `.env.local`, and starts a rebuild. Without that secret no password works, so the site stays hidden rather than going public. This keeps out casual visitors only; the page content still ships in the site's files. Set `SITE_HIDDEN` to `false` to make the site public again.

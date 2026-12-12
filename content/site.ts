@@ -3,6 +3,12 @@
 
 export const SITE_URL = 'https://sriramkakumanu.com';
 
+/**
+ * While true, every page sits behind a password screen and asks search engines not to index it.
+ * The password is set with `npm run site:password`. Set this to false to make the site public again.
+ */
+export const SITE_HIDDEN = true;
+
 export type Stat = { label: string; value: string };
 export type Place = { id: string; name: string; center: [number, number] };
 
